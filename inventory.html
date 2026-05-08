@@ -62,7 +62,7 @@
         }
 
         header {
-            padding: 1.5rem 2rem;
+            padding: 1rem 1.5rem;
             background: transparent;
             
             border-bottom: 1px solid var(--border-color);
@@ -74,7 +74,9 @@
             to { transform: translateY(0); opacity: 1; }
         }
 
-        .logo-container {
+        .header-inner {
+            max-width: 720px;
+            margin: 0 auto;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -82,19 +84,12 @@
         }
 
         .brand-logo {
-            width: 85px;
-            height: 85px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(0, 0, 0, 0.05);
-            border-radius: 14px;
-            padding: 6px;
-            border: 1px solid var(--border-color);
+            /* logo wrapper - styling removed to match hostel */
         }
         
         .brand-logo img {
-            width: 100%; height: 100%;
+            width: 75px;
+            height: 75px;
             object-fit: contain;
         }
 
@@ -102,7 +97,7 @@
 
         .logo-text h1 {
             font-family: 'Poppins', sans-serif;
-            font-size: 1.8rem;
+            font-size: 1.5rem;
             font-weight: 800;
             letter-spacing: 3px;
             color: var(--text-primary);
@@ -595,12 +590,13 @@
         }
         }
     </style>
+<base target="_blank">
 </head>
 <body>
     <div class="bg-pattern"></div>
     <div class="container">
         <header>
-            <div class="logo-container">
+            <div class="header-inner">
                 <div class="brand-logo">
                     <img src="logo.png" alt="STPL Logo">
                 </div>
@@ -616,10 +612,10 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
                 Back
             </a>
-            <button class="action-btn" id="exportBtn">
+            <a href="inventory_export.html" class="action-btn" id="exportBtn">
                 Export
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            </button>
+            </a>
         </div>
 
         <section class="form-section">
@@ -671,7 +667,7 @@
                     <p class="upload-text">Capture installation video</p>
                     <button type="button" class="upload-label" onclick="openCamera()">
                         Open Camera
-                    </button>
+                    </a>
                     <span id="uploadedFileName"></span>
                     <div class="video-preview-container" id="videoPreviewContainer">
                         <video id="attachedVideo" controls playsinline></video>
@@ -680,7 +676,7 @@
 
                 <button class="btn-submit" id="submitBtn" onclick="submitInventory()">
                     Save Inventory
-                </button>
+                </a>
             </div>
         </section>
 
